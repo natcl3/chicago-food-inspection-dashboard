@@ -1,0 +1,12 @@
+The base structure of this dashboard was completed by me, using online Dash tutorials and
+the various templates provided in class. Once the map was functional, Claude was used to
+help with the creation of the dropdowns to select year and establishment type. All use of 
+Claude was with extensive commenting so that nothing was done that I did not know the express
+purpose of, and I then went through and edited Claude's output to rearrange formatting,
+change and clarify wording of titles and labels, and add style. All style decisions were self-
+made (color palette source listed below).
+
+Sources:
+- https://dash.plotly.com/
+- https://www.learnui.design/tools/data-color-picker.html
+- Claude Sonnet 4.6
